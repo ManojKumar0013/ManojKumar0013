@@ -1,25 +1,3 @@
-# Manoj Kumar Bondada
-
-I study Computer Science and Engineering at Amrita Vishwa Vidyapeetham, Amritapuri. I like projects where I can follow a user action all the way through the interface, application logic and data.
-
-[![A platformer level generated from my GitHub activity](assets/light/level.svg)](https://manojkumar0013.github.io/ManojKumar0013/game/)
-
-## Selected work
-
-| Project | What to try |
-| --- | --- |
-| [HungryHub](https://github.com/ManojKumar0013/HungryHub-Online-Food-Ordering-System-) | Follow a food order through a React interface, Express API and PostgreSQL schema. |
-| [NexTune](https://github.com/ManojKumar0013/EMOTION_BASED_MUSIC_WEBSITE) | Pick a mood, discover a track and build a mix. |
-| [Circle Accuracy Challenge](https://github.com/ManojKumar0013/Circle-Accuracy-Challenge) | Draw around the centre dot and see how consistent your radius is. |
-| [Interactive portfolio](https://github.com/ManojKumar0013/portfolio) | Explore my skills, projects and FAQ in Main Mode, or navigate with the 3D robot arm. |
-
-## Play the contribution arcade
-
-My GitHub activity becomes a platformer level. Jump across the terrain, collect skill pickups and reach the flag. Open the game from the illustrated profile below.
-
-<details>
-<summary>Explore the illustrated profile, skills and activity panels</summary>
-
 <!-- PROFILE:START -->
 
 # Manoj Kumar Bondada
@@ -79,12 +57,3 @@ My GitHub activity becomes a platformer level. Jump across the terrain, collect 
 <p align="left"><a href="https://www.linkedin.com/in/manoj-kumar-bondada-a92410384"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/action-1.svg"><img src="assets/light/action-1.svg" alt="LinkedIn"></picture></a> &nbsp; <a href="mailto:manojkumarbondada123@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/action-2.svg"><img src="assets/light/action-2.svg" alt="Email"></picture></a> &nbsp; <a href="https://frontend-steel-nine-30.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/dark/action-3.svg"><img src="assets/light/action-3.svg" alt="Portfolio"></picture></a></p>
 
 <!-- PROFILE:END -->
-
-</details>
-
-
-## Inside this profile
-
-The artwork, activity panels and level data are generated from the [profile configuration](gen/config.json). The [browser game](game/) reads the generated level. The [leaderboard Worker](leaderboard/) can optionally accept verified score submissions.
-
-To preview the game locally, run `python -m http.server 8000` from the repository root and open `http://localhost:8000/game/`. Run `python -m gen --check` to verify the committed snapshot without fetching activity. See [the contributor guide](CONTRIBUTING.md) for rendering, testing and publishing.
