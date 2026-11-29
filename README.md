@@ -17,7 +17,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/dark/skills-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/light/skills-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/skills.svg">
-  <img src="assets/light/skills.svg" width="840" alt="Player Select. C: in training; PYTHON: 3 public repositories with evidence; JAVA: 1 public repositories with evidence; REACT: 2 public repositories with evidence; KOTLIN: in training; JAVASCRIPT: 5 public repositories with evidence">
+  <img src="assets/light/skills.svg" width="840" alt="Player Select. C: in training; PYTHON: 4 public repositories with evidence; JAVA: 1 public repositories with evidence; REACT: 2 public repositories with evidence; KOTLIN: in training; JAVASCRIPT: 5 public repositories with evidence">
 </picture>
 
 <picture>
@@ -44,7 +44,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/dark/scores-mobile.svg">
   <source media="(max-width: 600px)" srcset="assets/light/scores-mobile.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/dark/scores.svg">
-  <img src="assets/light/scores.svg" width="840" alt="High Scores. 103 contributions, 1-day current streak, 0 project stars and 4 followers.">
+  <img src="assets/light/scores.svg" width="840" alt="High Scores. 189 contributions, 2-day current streak, 0 project stars and 4 followers.">
 </picture>
 
 <picture>
