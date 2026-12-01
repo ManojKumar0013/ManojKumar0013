@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="840" height="335" viewBox="0 0 840 335" role="img" aria-label="Continue? Insert coin to connect: Linkedin /in/manoj-kumar-bondada, Email Send an email, Portfolio Live portfolio">
 <title>Continue? Insert coin to connect: Linkedin /in/manoj-kumar-bondada, Email Send an email, Portfolio Live portfolio</title>
 <defs><filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="2.4" result="b"/><feComponentTransfer in="b" result="b2"><feFuncA type="linear" slope="0.9"/></feComponentTransfer><feMerge><feMergeNode in="b2"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<radialGradient id="halo" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#6ff7b0" stop-opacity="0.099"/><stop offset="1" stop-color="#6ff7b0" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#8fe6ff" stop-opacity="0.099"/><stop offset="1" stop-color="#8fe6ff" stop-opacity="0"/></radialGradient>
 </defs>
 <style>
 .m{font-family:'JetBrains Mono','SF Mono','Cascadia Code','Fira Code',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
-.fg{fill:#e3ece7}.dim{fill:#8a9892}.faint{fill:#83978e}.green{fill:#6ff7b0}.green2{fill:#1f7a52}
-.amber{fill:#ffb547}.amber2{fill:#7a5a22}.mag{fill:#ff5ca8}.bgc{fill:#07090b}.card{fill:#0d1215}.screen{fill:#0a0e11}
+.fg{fill:#e3ece7}.dim{fill:#8a9892}.faint{fill:#83978e}.green{fill:#8fe6ff}.green2{fill:#1f7a52}
+.amber{fill:#ffb547}.amber2{fill:#7a5a22}.mag{fill:#ffa6cf}.bgc{fill:#07090b}.card{fill:#0d1215}.screen{fill:#0a0e11}
 .glow{filter:url(#glow)}
 .fb{transform-box:fill-box;transform-origin:center}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}}

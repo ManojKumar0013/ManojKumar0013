@@ -1,12 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="420" height="292" viewBox="0 0 420 292" role="img" aria-label="Continue? Contact links are listed under the panel.">
 <title>Continue? Contact links are listed under the panel.</title>
 <defs><filter id="glow" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="2.4" result="b"/><feComponentTransfer in="b" result="b2"><feFuncA type="linear" slope="0"/></feComponentTransfer><feMerge><feMergeNode in="b2"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<radialGradient id="halo" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#087344" stop-opacity="0.000"/><stop offset="1" stop-color="#087344" stop-opacity="0"/></radialGradient>
+<radialGradient id="halo" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#005f78" stop-opacity="0.000"/><stop offset="1" stop-color="#005f78" stop-opacity="0"/></radialGradient>
 </defs>
 <style>
 .m{font-family:'JetBrains Mono','SF Mono','Cascadia Code','Fira Code',Menlo,Consolas,'DejaVu Sans Mono','Liberation Mono',monospace}
-.fg{fill:#18211c}.dim{fill:#626c66}.faint{fill:#6a6254}.green{fill:#087344}.green2{fill:#9fd8bd}
-.amber{fill:#875100}.amber2{fill:#ecd2a6}.mag{fill:#c2185b}.bgc{fill:#f7f5ef}.card{fill:#ffffff}.screen{fill:#fbfaf6}
+.fg{fill:#18211c}.dim{fill:#626c66}.faint{fill:#6a6254}.green{fill:#005f78}.green2{fill:#9fd8bd}
+.amber{fill:#875100}.amber2{fill:#ecd2a6}.mag{fill:#9f295d}.bgc{fill:#f7f5ef}.card{fill:#ffffff}.screen{fill:#fbfaf6}
 .glow{filter:url(#glow)}
 .fb{transform-box:fill-box;transform-origin:center}
 @keyframes rise{from{opacity:0;transform:translateY(8px)}}
